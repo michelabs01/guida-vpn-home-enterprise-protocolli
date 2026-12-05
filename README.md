@@ -2,6 +2,9 @@
 
 **Perché leggere questa guida?** Oggi si sente parlare di VPN ovunque — dalle pubblicità su Internet fino agli uffici aziendali in Smart Working — ma spesso con molta confusione. Questa guida spiega **in modo semplice, intuitivo e senza gergo inutile** cos'è davvero una VPN, come funziona dietro le quinte, quando serve a casa e come la usano le aziende moderne.
 
+![Infografica VPN Home vs Enterprise](assets/vpn-home-enterprise-infografica.png)
+
+
 ---
 
 ## 1. Cos'è una VPN? (La Metafora Visiva per Tutti)
