@@ -1,5 +1,53 @@
-# guida-vpn-home-enterprise-protocolli
-Guida intuitiva alle VPN: cos'è, protocolli, casi reali in ambiente Home ed Enterprise contemporaneo, vantaggi/svantaggi e confronto tra tools Open-Source e Commerciali
+# 🛡️ Guida Completa alle VPN: Dal Funzionamento Base agli Scenari Home ed Enterprise Contemporanei
+
+**Perché leggere questa guida?** Oggi si sente parlare di VPN ovunque — dalle pubblicità su Internet fino agli uffici aziendali in Smart Working — ma spesso con molta confusione. Questa guida spiega **in modo semplice, intuitivo e senza gergo inutile** cos'è davvero una VPN, come funziona dietro le quinte, quando serve a casa e come la usano le aziende moderne.
+
+---
+
+## 1. Cos'è una VPN? (La Metafora Visiva per Tutti)
+
+**VPN** significa *Virtual Private Network* (Rete Privata Virtuale).
+
+Per capire come funziona senza essere un tecnico, immagina di dover spedire una lettera riservata:
+* **Senza VPN (Internet normale):** è come spedire una **cartolina illustrata**. Chiunque la maneggi lungo il percorso (il gestore del Wi-Fi del bar, il tuo provider Internet, un malintenzionato sulla stessa rete) può leggere cosa c'è scritto e vedere chi sei e dove stai mandando i dati.
+* **Con una VPN:** è come mettere la lettera dentro un **furgone blindato** che viaggia attraverso un **tunnel sotterraneo privato e crittografato** fino a destinazione. Dall'esterno si vede solo il furgone entrare nel tunnel, ma nessuno può vedere cosa c'è dentro né dove stia andando realmente.
+
+### Schema Visivo: Traffico Normale vs Tunnel VPN
+
+```mermaid
+flowchart LR
+    subgraph SENZA_VPN [❌ Connessione Standard - Esposta]
+        U1[💻 Tuo Dispositivo] -- "Dati in chiaro / IP visibile" --> W1[📡 Wi-Fi Pubblico / ISP]
+        W1 -- "Traffico intercettato o tracciato" --> S1[🌐 Sito Web / Server]
+    end
+
+    subgraph CON_VPN [✅ Connessione VPN - Protetta]
+        U2[💻 Tuo Dispositivo] == "🔒 Tunnel Crittografato" ==> V2[🛡️ Server VPN]
+        V2 -- "Esce con l'IP del Server VPN" --> S2[🌐 Sito Web / Rete Aziendale]
+    end
+```
+
+---
+
+## 2. Come Funziona in 3 Passaggi Semplici
+
+Quando premi il tasto **"Connetti"** sulla tua app VPN, succedono tre cose in meno di un secondo:
+
+1. **Autenticazione (Chi sei?):** il tuo dispositivo e il server VPN si riconoscono scambiandosi chiavi crittografiche (o certificati/password).
+2. **Incapsulamento e Cifratura (La chiusura nel furgone):** ogni pacchetto di dati che esce dal tuo computer o smartphone viene cifrato (reso illeggibile) e inserito dentro un nuovo pacchetto diretto al server VPN.
+3. **Instradamento (Uscita dal tunnel):** il server VPN riceve il pacchetto, lo decifra e lo inoltra al sito web o alla rete aziendale per conto tuo. Per il sito di destinazione, la richiesta arriva dal server VPN, non da casa tua.
+
+---
+
+## 3. I Protocolli VPN Principali (In Parole Semplici)
+
+Il **protocollo** è l'insieme di regole matematiche che costruisce il tunnel e cifra i dati. Ecco i tre più importanti oggi:
+
+| Protocollo | Carattere | Velocità | Sicurezza | Dove si usa di più |
+| :--- | :--- | :--- | :--- | :--- |
+| **WireGuard** | Moderno, leggero (~4.000 righe di codice) | ⚡ **Altissima** | 🔒 **Eccellente** (crittografia moderna) | Smartphone, uso quotidiano, reti moderne e self-hosted |
+| **OpenVPN** | Il veterano open-source, super collaudato | ⚖️ **Media** | 🔒 **Molto Alta** (altamente configurabile) | Server aziendali, router, aggiramento firewall restrittivi |
+| **IPsec / IKEv2** | Lo standard industriale integrato nei sistemi | 🚀 **Alta** (ottimo su mobile) | 🔒 **Alta** (se ben configurato) | Collegamenti tra sedi aziendali (*Site-to-Site*) e dispositivi mobili |
 
 ---
 
